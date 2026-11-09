@@ -1,0 +1,17 @@
+
+10) Databáze restauracních zarízení s možností hodnocení zákazníky
+	Cílem projektu je vytvorení konzolové aplikace umožnující správu a hodnocení restauracních
+	zarízení.
+
+	Základní parametry:
+
+		1. Vkládání, editace a mazání restauracních zarízení. Seznam bude lineárne vázaný.
+			
+
+		2. Ke každému zarízení bude možné vložit bodové hodnocení a slovní komentár.
+
+		3. Aplikace umožní hledání a razení zarízení dle hodnocení ci abecedního poradí.
+
+
+Bonusový úkol: Implementujte možnost vložení jídelnícku ke každé restauraci a hledání v
+jídelnících
