@@ -3,26 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeProject1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeProject1.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\RestauraceDB.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:RestauraceDB.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Restaurace.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Restaurace.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Restaurace.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Restaurace.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeLists.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakePresets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakePresets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeProject1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CMakeProject1.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Header.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Header.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|CMake Overview Pages||{B1CAA5B0-FEB1-4350-8AB9-F895876842F2}"
     }
   ],
   "DocumentGroupContainers": [
@@ -32,24 +34,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "stdio.h",
-              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
-              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
-              "ViewState": "AgIAAHkCAAAAAAAAAAAnwIUCAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-09T23:30:22.113Z",
+              "DocumentIndex": 3,
+              "Title": "CMakeLists.txt",
+              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeLists.txt",
+              "RelativeDocumentMoniker": "CMakeLists.txt",
+              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeLists.txt",
+              "RelativeToolTip": "CMakeLists.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-27T20:25:41.385Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
+              "Title": "CMakePresets.json",
+              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakePresets.json",
+              "RelativeDocumentMoniker": "CMakePresets.json",
+              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakePresets.json",
+              "RelativeToolTip": "CMakePresets.json",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-27T20:26:04.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "CMakeProject1.h",
               "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeProject1.h",
               "RelativeDocumentMoniker": "CMakeProject1.h",
@@ -57,56 +72,47 @@
               "RelativeToolTip": "CMakeProject1.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-09T22:10:03.575Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Header.h",
-              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Header.h",
-              "RelativeDocumentMoniker": "Header.h",
-              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Header.h",
-              "RelativeToolTip": "Header.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-09T22:04:03.208Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "CMakeLists.txt",
-              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeLists.txt",
-              "RelativeDocumentMoniker": "CMakeLists.txt",
-              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeLists.txt",
-              "RelativeToolTip": "CMakeLists.txt",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2026-10-24T11:30:10.129Z",
+              "WhenOpened": "2026-11-27T20:26:01.386Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CMakeProject1.c",
-              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeProject1.c",
-              "RelativeDocumentMoniker": "CMakeProject1.c",
-              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\CMakeProject1.c",
-              "RelativeToolTip": "CMakeProject1.c",
-              "ViewState": "AgIAAEIAAAAAAAAAAAAuwEkAAAABAAAAAAAAAA==",
+              "Title": "RestauraceDB.c",
+              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\RestauraceDB.c",
+              "RelativeDocumentMoniker": "RestauraceDB.c",
+              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\RestauraceDB.c",
+              "RelativeToolTip": "RestauraceDB.c",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAgwOkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2026-10-22T19:27:14.825Z",
+              "WhenOpened": "2026-11-27T20:25:40.994Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CMake Overview Pages",
-              "DocumentMoniker": "CMake Overview Pages",
-              "ToolTip": "CMake Overview Pages",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-10-22T19:27:05.395Z"
+              "DocumentIndex": 1,
+              "Title": "Restaurace.h",
+              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Restaurace.h",
+              "RelativeDocumentMoniker": "Restaurace.h",
+              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Restaurace.h",
+              "RelativeToolTip": "Restaurace.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-27T20:19:19.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Restaurace.c",
+              "DocumentMoniker": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Restaurace.c",
+              "RelativeDocumentMoniker": "Restaurace.c",
+              "ToolTip": "C:\\Users\\lukas\\OneDrive\\Documenten\\programing\\Project_vutfekt\\Project\\CMakeProject1\\Restaurace.c",
+              "RelativeToolTip": "Restaurace.c",
+              "ViewState": "AgIAABABAAAAAAAAAAAgwBwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-11-27T20:14:37.426Z",
+              "EditorCaption": ""
             }
           ]
         }

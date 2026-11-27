@@ -49,7 +49,14 @@ cmake_ninja_workdir = C$:\Users\lukas\OneDrive\Documenten\programing\Project_vut
 
 build cmake_object_order_depends_target_CMakeProject1: phony || .
 
-build CMakeFiles\CMakeProject1.dir\CMakeProject1.c.obj: C_COMPILER__CMakeProject1_unscanned_Debug C$:\Users\lukas\OneDrive\Documenten\programing\Project_vutfekt\Project\CMakeProject1\CMakeProject1.c || cmake_object_order_depends_target_CMakeProject1
+build CMakeFiles\CMakeProject1.dir\Restaurace.c.obj: C_COMPILER__CMakeProject1_unscanned_Debug C$:\Users\lukas\OneDrive\Documenten\programing\Project_vutfekt\Project\CMakeProject1\Restaurace.c || cmake_object_order_depends_target_CMakeProject1
+  FLAGS = /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1
+  OBJECT_DIR = CMakeFiles\CMakeProject1.dir
+  OBJECT_FILE_DIR = CMakeFiles\CMakeProject1.dir
+  TARGET_COMPILE_PDB = CMakeFiles\CMakeProject1.dir\
+  TARGET_PDB = CMakeProject1.pdb
+
+build CMakeFiles\CMakeProject1.dir\RestauraceDB.c.obj: C_COMPILER__CMakeProject1_unscanned_Debug C$:\Users\lukas\OneDrive\Documenten\programing\Project_vutfekt\Project\CMakeProject1\RestauraceDB.c || cmake_object_order_depends_target_CMakeProject1
   FLAGS = /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1
   OBJECT_DIR = CMakeFiles\CMakeProject1.dir
   OBJECT_FILE_DIR = CMakeFiles\CMakeProject1.dir
@@ -64,7 +71,7 @@ build CMakeFiles\CMakeProject1.dir\CMakeProject1.c.obj: C_COMPILER__CMakeProject
 #############################################
 # Link the executable CMakeProject1.exe
 
-build CMakeProject1.exe: C_EXECUTABLE_LINKER__CMakeProject1_Debug CMakeFiles\CMakeProject1.dir\CMakeProject1.c.obj
+build CMakeProject1.exe: C_EXECUTABLE_LINKER__CMakeProject1_Debug CMakeFiles\CMakeProject1.dir\Restaurace.c.obj CMakeFiles\CMakeProject1.dir\RestauraceDB.c.obj
   FLAGS = /DWIN32 /D_WINDOWS /W3 /MDd /Zi /Ob0 /Od /RTC1
   LINK_FLAGS = /machine:x64 /debug /INCREMENTAL /subsystem:console
   LINK_LIBRARIES = kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib
