@@ -5,7 +5,7 @@ Konzolová aplikace v jazyce C pro přehlednou evidenci restaurací, jejich hodn
 ## Autoři
 * **Stanislav Derkach**
 * **Lukáš J. Bleeker**
-* FEKT VUT v Brně (2026)
+
 
 ## Hlavní funkce
 * **Správa podniků (CRUD):**
